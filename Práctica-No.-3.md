@@ -1,3 +1,3 @@
 # Práctica No. 3
 
-- Con la instancia creada en la **Práctica No. 2** haga que salga a Internet utilizando una instancia NAT
+- Ahora creé una instancia en la subred privada **SIN IP PÚBLICA** para posteriormente poder darle salida vía NAT GW y acceso solamente por bastión.
