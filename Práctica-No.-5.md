@@ -1,9 +1,9 @@
 # Práctica No. 5
 
 - Creé tres VPC de la siguiente forma:
-* VPC-A: CIDR 10.0.0.0/16
-* VPC-B: CIDR: 172.16.0.0/16
-* VPC-C: CIDR: 192.168.0.0/16
+1. VPC-A: CIDR 10.0.0.0/16
+2. VPC-B: CIDR: 172.16.0.0/16
+3. VPC-C: CIDR: 192.168.0.0/16
 - A cada una de ellas crear tres subredes públicas y privadas con el rango que usted elija.
 - Luego creé un VPC Peering entre las VPCs anteriormente creadas
 - Modifique la tabla de route correspondientes
