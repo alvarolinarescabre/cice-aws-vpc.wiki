@@ -1,8 +1,11 @@
 # Práctica No. 5
 
-- Eliminé el NAT Gateway de la **Práctica No. 4**
-- Ahora repita la **Práctica No. 1** pero asígnele el CIDR 192.168.0.0/20 en una nueva VPC
-- Luego creé un VPC Peering entre la VPC anteriormente creada y la de la Práctica No. 1 
+- Creé tres VPC de la siguiente forma:
+* VPC-A: CIDR 10.0.0.0/16
+* VPC-B: CIDR: 172.16.0.0/16
+* VPC-C: CIDR: 192.168.0.0/16
+- A cada una de ellas crear tres subredes públicas y privadas con el rango que usted elija.
+- Luego creé un VPC Peering entre las VPCs anteriormente creadas
 - Modifique la tabla de route correspondientes
 - Creé una instancia en la subnet privada de la VPC creada en esta práctica
-- Compruebe la comunicación entre las instancia por medio del comando **ping**
+- Compruebe la comunicación entre las instancia por medio del comando **ping** en cada VPC.
