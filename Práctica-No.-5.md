@@ -2,7 +2,7 @@
 
 - Creé tres VPC de la siguiente forma:
 ```
-1. VPC-A: CIDR 10.0.0.0/16
+1. VPC-A: CIDR: 10.0.0.0/16
 2. VPC-B: CIDR: 172.16.0.0/16
 3. VPC-C: CIDR: 192.168.0.0/16
 ```
