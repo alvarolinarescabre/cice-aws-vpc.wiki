@@ -8,7 +8,7 @@
 ```
 
 - A cada una de ellas crear tres subredes públicas y privadas con el rango que usted elija.
-- Luego creé un VPC Peering entre las VPCs anteriormente creadas
+- Luego creé los VPC Peering necesarios para permitir la comunicación entre todas las VPCs.
 - Modifique la tabla de route correspondientes
 - Creé una instancia en la subnet privada de la VPC creada en esta práctica
 - Compruebe la comunicación entre las instancia por medio del comando **ping** en cada VPC.
